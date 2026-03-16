@@ -1,0 +1,32 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "redhat.java",
+  "java.import.maven.enabled": false,
+  "java.import.gradle.enabled": false,
+  "java.import.gradle.wrapper.enabled": false,
+  "java.import.gradle.annotationProcessing.enabled": false,
+  "java.completion.enabled": false,
+  "java.completion.postfix.enabled": false,
+  "java.completion.guessMethodArguments": "off",
+  "java.completion.matchCase": "off",
+  "java.completion.lazyResolveTextEdit.enabled": false,
+  "java.signatureHelp.enabled": false,
+  "java.hover.javadoc.enabled": false,
+  "java.inlayHints.parameterNames.enabled": "none",
+  "java.cleanup.actions": [],
+  "java.server.launchMode": "Standard",
+  "java.saveActions.organizeImports": false,
+  "editor.codeActionsOnSave": {
+
+  },
+  "java.completion.filteredTypes": [
+    "java.*",
+    "java.awt.*",
+    "com.sun.*",
+    "sun.*",
+    "jdk.*",
+    "org.graalvm.*",
+    "io.micrometer.shaded.*"
+  ],
+
+}
